@@ -56,7 +56,7 @@ const en: Content = {
     ctaSecondary: "See my work",
     stats: [
       { value: "6+", label: "years in production systems" },
-      { value: "25s → 2s", label: "response time after SQL tuning" },
+      { value: "End to end", label: "front end, back end, databases and deploy" },
       { value: "ES / EN", label: "native Spanish, conversational English" },
     ],
   },
@@ -96,9 +96,9 @@ const en: Content = {
       {
         title: "Portal migration and SQL performance",
         context: "Consulting client (confidential) · via TACTECH",
-        problem: "A customer portal and an admin portal had to be migrated, and key endpoints took around 25 seconds to respond.",
-        solution: "Built REST APIs and BFF layers in NestJS on microservices, Microsoft Entra ID authentication with granular permissions, and tuned critical queries using execution plans.",
-        result: "Response times on high-traffic endpoints dropped from about 25s to about 2s.",
+        problem: "A customer portal and an admin portal had to be migrated, and several high-traffic endpoints were too slow.",
+        solution: "Built REST APIs and BFF layers in NestJS on microservices, Microsoft Entra ID authentication with granular permissions, and improved the database: table redesign, indexes and query restructuring based on execution plans.",
+        result: "Much faster response times on the slowest, most used endpoints.",
         stack: ["NestJS", "Angular", "Prisma", "SQL Server", "PostgreSQL"],
       },
       {
@@ -136,7 +136,7 @@ const en: Content = {
         company: "TACTECH",
         role: "Semi Senior Full Stack Developer",
         dates: "Aug 2026 – Nov 2026",
-        points: ["NestJS microservices and BFF layers", "Microsoft Entra ID authentication", "SQL tuning from ~25s to ~2s"],
+        points: ["NestJS microservices and BFF layers", "Microsoft Entra ID authentication", "Database design and indexing for performance"],
       },
       {
         company: "Pullman Bus",
@@ -179,7 +179,7 @@ const es: Content = {
     ctaSecondary: "Ver mi trabajo",
     stats: [
       { value: "6+", label: "años en sistemas en producción" },
-      { value: "25s → 2s", label: "tiempo de respuesta tras optimizar SQL" },
+      { value: "De punta a punta", label: "frontend, backend, bases de datos y despliegue" },
       { value: "ES / EN", label: "español nativo, inglés conversacional" },
     ],
   },
@@ -219,9 +219,9 @@ const es: Content = {
       {
         title: "Migración de portales y rendimiento SQL",
         context: "Cliente de consultoría (confidencial) · vía TACTECH",
-        problem: "Había que migrar un portal de clientes y uno de administración, y algunos endpoints clave tardaban cerca de 25 segundos.",
-        solution: "Desarrollé APIs REST y capas BFF en NestJS sobre microservicios, autenticación con Microsoft Entra ID con permisos granulares y optimicé consultas críticas analizando planes de ejecución.",
-        result: "Los endpoints de alta demanda bajaron de ~25s a ~2s.",
+        problem: "Había que migrar un portal de clientes y uno de administración, y varios endpoints de alta demanda eran demasiado lentos.",
+        solution: "Desarrollé APIs REST y capas BFF en NestJS sobre microservicios, autenticación con Microsoft Entra ID con permisos granulares y mejoré la base de datos: rediseño de tablas, índices y reestructuración de consultas a partir de los planes de ejecución.",
+        result: "Tiempos de respuesta mucho menores en los endpoints más lentos y usados.",
         stack: ["NestJS", "Angular", "Prisma", "SQL Server", "PostgreSQL"],
       },
       {
@@ -259,7 +259,7 @@ const es: Content = {
         company: "TACTECH",
         role: "Desarrollador Full Stack Semi Senior",
         dates: "Ago 2026 – Nov 2026",
-        points: ["Microservicios y capas BFF en NestJS", "Autenticación con Microsoft Entra ID", "Optimización SQL de ~25s a ~2s"],
+        points: ["Microservicios y capas BFF en NestJS", "Autenticación con Microsoft Entra ID", "Diseño de tablas e índices para rendimiento"],
       },
       {
         company: "Pullman Bus",
