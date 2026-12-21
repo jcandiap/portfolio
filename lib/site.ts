@@ -8,7 +8,7 @@ export const site = {
   github: "https://github.com/jcandiap",
   // Contact form: create a free access key at https://web3forms.com with your email.
   // The key is safe to publish: it only lets people send you messages, it never shows your email.
-  web3formsKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "",
+  web3formsKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "16b57b79-efd7-4cc6-8d21-241724ed486e",
   // Put a professional photo at public/profile.jpg and set this to "/profile.jpg".
   photo: "",
 };

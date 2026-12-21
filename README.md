@@ -15,7 +15,7 @@ Open http://localhost:3000. Visitors are sent to `/en/` or `/es/` based on their
 
 - `lib/content.ts`: all texts, case studies, experience and education, in both languages.
 - `lib/site.ts`: links (Upwork, LinkedIn, GitHub), photo and tech stack.
-- Contact form: get a free access key at https://web3forms.com (250 messages/month) and set `NEXT_PUBLIC_WEB3FORMS_KEY` (in `.env.local` for local runs, as a repository variable for GitHub Pages, or in Vercel settings). Without a key the form is hidden.
+- Contact form: messages go through Web3Forms (free, 250/month), so your email is never published. The access key is in `lib/site.ts`; change it there if you create a new one at https://web3forms.com.
 - Profile photo: put it at `public/profile.jpg` and set `photo: "/profile.jpg"` in `lib/site.ts`.
 
 ## Deploy
