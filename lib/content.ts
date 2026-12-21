@@ -35,7 +35,13 @@ export type Content = {
     educationTitle: string;
     education: { school: string; degree: string; dates: string }[];
   };
-  contact: { title: string; text: string; upwork: string; linkedin: string; email: string };
+  contact: {
+    title: string;
+    text: string;
+    upwork: string;
+    linkedin: string;
+    form: { name: string; email: string; message: string; send: string; sending: string; ok: string; error: string; or: string };
+  };
   footer: string;
   switchLang: string;
 };
@@ -157,7 +163,16 @@ const en: Content = {
     text: "Tell me what you need and I'll reply with how I would approach it, a time estimate and a price.",
     upwork: "Hire me on Upwork",
     linkedin: "Message me on LinkedIn",
-    email: "Email me",
+    form: {
+      name: "Name",
+      email: "Your email",
+      message: "Tell me about your project",
+      send: "Send message",
+      sending: "Sending...",
+      ok: "Thanks! I'll get back to you soon.",
+      error: "Something went wrong. Please try again or reach me on Upwork.",
+      or: "Or reach me on",
+    },
   },
   footer: "Built with Next.js.",
   switchLang: "Español",
@@ -280,7 +295,16 @@ const es: Content = {
     text: "Cuéntame qué necesitas y te respondo con cómo lo abordaría, una estimación de tiempo y un precio.",
     upwork: "Contrátame en Upwork",
     linkedin: "Escríbeme en LinkedIn",
-    email: "Escríbeme un correo",
+    form: {
+      name: "Nombre",
+      email: "Tu correo",
+      message: "Cuéntame sobre tu proyecto",
+      send: "Enviar mensaje",
+      sending: "Enviando...",
+      ok: "¡Gracias! Te responderé pronto.",
+      error: "Algo salió mal. Inténtalo de nuevo o escríbeme en Upwork.",
+      or: "O escríbeme en",
+    },
   },
   footer: "Hecho con Next.js.",
   switchLang: "English",

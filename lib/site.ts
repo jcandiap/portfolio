@@ -6,8 +6,9 @@ export const site = {
   upwork: "https://www.upwork.com/freelancers/~019377df8e99af2392",
   linkedin: "https://www.linkedin.com/in/jcandiap",
   github: "https://github.com/jcandiap",
-  // Add your email to show an "Email me" button, e.g. "name@example.com".
-  email: "",
+  // Contact form: create a free access key at https://web3forms.com with your email.
+  // The key is safe to publish: it only lets people send you messages, it never shows your email.
+  web3formsKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "",
   // Put a professional photo at public/profile.jpg and set this to "/profile.jpg".
   photo: "",
 };

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Content } from "@/lib/content";
 import { site, skills, type Locale } from "@/lib/site";
+import ContactForm from "./ContactForm";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -208,10 +209,11 @@ export default function Portfolio({ lang, c }: { lang: Locale; c: Content }) {
           <div className="rounded-2xl border border-accent/40 bg-gradient-to-br from-violet-950 to-surface p-8 sm:p-12">
             <h2 className="text-2xl font-semibold sm:text-3xl">{c.contact.title}</h2>
             <p className="mt-3 max-w-2xl text-muted">{c.contact.text}</p>
-            <div className="mt-6 flex flex-wrap gap-3">
+            {site.web3formsKey && <ContactForm accessKey={site.web3formsKey} t={c.contact.form} />}
+            {site.web3formsKey && <p className="mt-8 text-sm text-muted">{c.contact.form.or}</p>}
+            <div className={`${site.web3formsKey ? "mt-3" : "mt-6"} flex flex-wrap gap-3`}>
               <ButtonLink href={site.upwork} primary>{c.contact.upwork}</ButtonLink>
               <ButtonLink href={site.linkedin}>{c.contact.linkedin}</ButtonLink>
-              {site.email && <ButtonLink href={`mailto:${site.email}`}>{c.contact.email}</ButtonLink>}
             </div>
           </div>
         </section>
