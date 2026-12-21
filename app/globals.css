@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0f0a1a;
+  --color-surface: #18112a;
+  --color-border: #2c2145;
+  --color-accent: #8b5cf6;
+  --color-accent-soft: #c4b5fd;
+  --color-muted: #a59cb8;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-bg);
+  color: #ede9f6;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
